@@ -1,0 +1,9 @@
+function calculateTotal(prices) {
+    let total = 0;
+    for (const price of prices) {
+        total = total + price
+    }  
+    return total 
+}
+
+console.log(calculateTotal([0.5, 0.7]))
