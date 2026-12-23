@@ -6,4 +6,4 @@ function calculateTotal(prices) {
     return total 
 }
 
-console.log(calculateTotal([0.5, 0.7]))
+console.log(calculateTotal([100, 200, 800]))
